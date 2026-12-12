@@ -1,0 +1,7 @@
+# GitIgnore for ds208
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Ensure retail store sales dataset is tracked
+!data/retail_store_sales.csv
